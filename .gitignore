@@ -1,0 +1,5 @@
+/PCB/**/~*.lck
+/PCB/**/*.kicad_prl
+/PCB/**/*-backups/
+/PCB/**/fp-info-cache
+/PCB/**/.history/
